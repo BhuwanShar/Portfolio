@@ -18,12 +18,15 @@
 <meta name="twitter:description" content="Computational biology research on graph learning, biomarker discovery, and protein dynamics."/>
 <meta name="twitter:image" content="https://bhuwanshar.github.io/Portfolio/assets/bg.png"/>
 <title>Research | Bhuwan Sharma</title>
-<link rel="icon" type="image/svg+xml" href="assets/favicon.png" />
+<link rel="icon" type="image/png" href="assets/pp.png"/>
 <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 
-<nav id="topnav">
+<nav id="topnav" aria-label="Primary">
+  <button id="mobBtn" class="mob-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobMenu">
+    <span></span><span></span><span></span>
+  </button>
   <div class="nav-links">
     <a href="index.html">Home</a>
     <a href="cv.html">CV</a>
@@ -33,22 +36,20 @@
     <a href="contact.html">Contact</a>
   </div>
   <div class="nav-tools">
-    <button id="themeBtn" class="nav-btn" aria-label="Toggle theme">
+   <button id="themeBtn" class="nav-btn" aria-label="Toggle theme">
       <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.73 12.73l1.41 1.41M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.41-1.41"/></svg>
       <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
-    </button>
-    <button id="mobBtn" class="nav-btn mob-btn" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    </button> 
   </div>
 </nav>
 
+<div class="mob-menu-backdrop"></div>
 <div class="mob-menu" id="mobMenu">
   <a href="index.html">Home</a>
-  <a href="publications.html">Publications</a>
-  <a href="software.html">Software</a>
-  <a href="research.html">Research</a>
   <a href="cv.html">CV</a>
+  <a href="research.html">Research</a>
+  <a href="software.html">Software</a>
+  <a href="publications.html">Publications</a>
   <a href="contact.html">Contact</a>
 </div>
 
@@ -57,7 +58,6 @@
 <div class="layout">
   <aside class="sidebar">
     <div class="profile-photo">
-      <div class="profile-fallback">BS</div>
       <img src="assets/pp.png" alt="Bhuwan Sharma" onerror="this.style.display='none'"/>
     </div>
     <p class="sidebar-name">Bhuwan Sharma</p>

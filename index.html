@@ -12,13 +12,14 @@
 <meta property="og:description" content="Research in computational biology, graph neural networks, biomarker discovery, and protein dynamics."/>
 <meta property="og:url" content="https://bhuwanshar.github.io/Portfolio/"/>
 <meta property="og:image" content="https://bhuwanshar.github.io/Portfolio/assets/bg.png"/>
-<meta property="og:image:alt" content="Scientific background image from Bhuwan Sharma's computational biology portfolio"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Bhuwan Sharma | Computational Biology Researcher"/>
-<meta name="twitter:description" content="Research in computational biology, graph neural networks, biomarker discovery, and protein dynamics."/>
-<meta name="twitter:image" content="https://bhuwanshar.github.io/Portfolio/assets/bg.png"/>
 <title>Bhuwan Sharma | Computational Biology Researcher</title>
-<link rel="icon" type="image/svg+xml" href="assets/favicon.png" />
+<link rel="icon" type="image/png" href="assets/pp.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<script>
+try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;else if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark';}catch(e){}
+</script>
 <link rel="stylesheet" href="style.css"/>
 <script type="application/ld+json">
 {
@@ -28,32 +29,25 @@
   "url": "https://bhuwanshar.github.io/Portfolio/",
   "image": "https://bhuwanshar.github.io/Portfolio/assets/pp.png",
   "jobTitle": "Research Scholar in Computational and Systems Biology",
-  "affiliation": {
-    "@type": "Organization",
-    "name": "University of North Bengal"
-  },
+  "affiliation": { "@type": "Organization", "name": "University of North Bengal" },
   "sameAs": [
     "https://github.com/BhuwanShar",
     "https://www.researchgate.net/profile/Bhuwan-Sharma-5",
     "https://orcid.org/0009-0004-7621-1207",
     "https://www.linkedin.com/in/bhuwansharma2002"
   ],
-  "knowsAbout": [
-    "Computational biology",
-    "Systems biology",
-    "Graph neural networks",
-    "Biomarker discovery",
-    "Protein dynamics",
-    "Structural bioinformatics"
-  ]
+  "knowsAbout": ["Computational biology","Systems biology","Graph neural networks","Biomarker discovery","Protein dynamics","Structural bioinformatics"]
 }
 </script>
 </head>
 <body>
 
-  
+<div id="scrollRail" aria-hidden="true"></div>
 
-<nav id="topnav">
+<nav id="topnav" aria-label="Primary">
+  <button id="mobBtn" class="mob-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobMenu">
+    <span></span><span></span><span></span>
+  </button>
   <div class="nav-links">
     <a href="index.html">Home</a>
     <a href="cv.html">CV</a>
@@ -67,63 +61,50 @@
       <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.73 12.73l1.41 1.41M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.41-1.41"/></svg>
       <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
     </button>
-    <button id="mobBtn" class="nav-btn mob-btn" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
   </div>
 </nav>
 
+<div class="mob-menu-backdrop"></div>
 <div class="mob-menu" id="mobMenu">
   <a href="index.html">Home</a>
-  <a href="publications.html">Publications</a>
-  <a href="software.html">Software</a>
-  <a href="research.html">Research</a>
   <a href="cv.html">CV</a>
+  <a href="research.html">Research</a>
+  <a href="software.html">Software</a>
+  <a href="publications.html">Publications</a>
   <a href="contact.html">Contact</a>
 </div>
 
 <div class="banner">
-  <!-- overlay and sheen are now real elements — more reliable than
-       stacking two pseudo-elements on the same node -->
-  <div class="banner__overlay"></div>
-  <div class="banner__sheen"></div>
-
+  <canvas class="banner-canvas" aria-hidden="true"></canvas>
+  <div class="banner-overlay" aria-hidden="true"></div>
   <blockquote class="banner-quote">
     Reality is not fundamentally made of objects -
-    it is made of <em>relationships</em>
-    
+    it is made of <span>relationships</span>
   </blockquote>
 </div>
 
 <div class="layout">
-
-
   <aside class="sidebar">
     <div class="profile-photo">
-      <div class="profile-fallback">BS</div>
       <img src="assets/pp.png" alt="Bhuwan Sharma" onerror="this.style.display='none'"/>
     </div>
-
     <p class="sidebar-name">Bhuwan Sharma</p>
     <p class="sidebar-title">Research Scholar</p>
-
     <div class="sidebar-contact">
       <a href="mailto:bhuwangautam09@gmail.com">bhuwangautam09@gmail.com</a>
     </div>
-
     <div class="sidebar-affiliation">
       <strong>Computational &amp; Systems Biology</strong><br/>
       University of North Bengal<br/>
       Siliguri, India
     </div>
-
     <div class="sidebar-links">
       <a href="https://github.com/BhuwanShar" target="_blank" rel="noopener" class="sidebar-link">
         <span class="sl-icon"><svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>
         <span class="sl-label">GitHub</span>
       </a>
       <a href="https://www.researchgate.net/profile/Bhuwan-Sharma-5" target="_blank" rel="noopener" class="sidebar-link">
-        <span class="sl-icon"><svg width="24px" height="24px" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg"><title>ResearchGate icon</title><path d="M19.586 0c-.818 0-1.508.19-2.073.565-.563.377-.97.936-1.213 1.68a3.193 3.193 0 0 0-.112.437 8.365 8.365 0 0 0-.078.53 9 9 0 0 0-.05.727c-.01.282-.013.621-.013 1.016a31.121 31.123 0 0 0 .014 1.017 9 9 0 0 0 .05.727 7.946 7.946 0 0 0 .077.53h-.005a3.334 3.334 0 0 0 .113.438c.245.743.65 1.303 1.214 1.68.565.376 1.256.564 2.075.564.8 0 1.536-.213 2.105-.603.57-.39.94-.916 1.175-1.65.076-.235.135-.558.177-.93a10.9 10.9 0 0 0 .043-1.207v-.82c0-.095-.047-.142-.14-.142h-3.064c-.094 0-.14.047-.14.141v.956c0 .094.046.14.14.14h1.666c.056 0 .084.03.084.086 0 .36 0 .62-.036.865-.038.244-.1.447-.147.606-.108.385-.348.664-.638.876-.29.212-.738.35-1.227.35-.545 0-.901-.15-1.21-.353-.306-.203-.517-.454-.67-.915a3.136 3.136 0 0 1-.147-.762 17.366 17.367 0 0 1-.034-.656c-.01-.26-.014-.572-.014-.939a26.401 26.403 0 0 1 .014-.938 15.821 15.822 0 0 1 .035-.656 3.19 3.19 0 0 1 .148-.76 1.89 1.89 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352.508 0 .815.096 1.144.303.33.207.528.492.764.925.047.094.111.118.198.07l1.044-.43c.075-.048.09-.115.042-.199a3.549 3.549 0 0 0-.466-.742 3 3 0 0 0-.679-.607 3.313 3.313 0 0 0-.903-.41A4.068 4.068 0 0 0 19.586 0zM8.217 5.836c-1.69 0-3.036.086-4.297.086-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.773-.029 2.12-.086 3.465-.086 1.29 0 2.951.057 3.667.086v-.831l-1.49-.2c-.773-.115-1.174-.487-1.174-2.264v-4.784c.688.057 1.29.057 2.206.057 1.748 3.123 3.41 5.472 4.355 6.56.86 1.032 2.177 1.691 3.839 1.691.487 0 1.003-.086 1.318-.23v-.744c-1.031 0-2.063-.716-2.808-1.518-1.26-1.376-2.95-3.582-4.355-6.074 2.32-.545 4.04-2.722 4.04-4.9 0-3.208-2.492-4.698-5.758-4.698zm-.515 1.29c2.406 0 3.839 1.26 3.839 3.552 0 2.263-1.547 3.782-4.097 3.782-.974 0-1.404-.03-2.063-.086v-7.19c.66-.059 1.547-.059 2.32-.059z"/></svg></span>
+        <span class="sl-icon"><svg viewBox="0 0 24 24"><path d="M19.586 0c-.818 0-1.508.19-2.073.565-.563.377-.97.936-1.213 1.68a3.193 3.193 0 0 0-.112.437 8.365 8.365 0 0 0-.078.53 9 9 0 0 0-.05.727c-.01.282-.013.621-.013 1.016a31.121 31.123 0 0 0 .014 1.017 9 9 0 0 0 .05.727 7.946 7.946 0 0 0 .077.53h-.005a3.334 3.334 0 0 0 .113.438c.245.743.65 1.303 1.214 1.68.565.376 1.256.564 2.075.564.8 0 1.536-.213 2.105-.603.57-.39.94-.916 1.175-1.65.076-.235.135-.558.177-.93a10.9 10.9 0 0 0 .043-1.207v-.82c0-.095-.047-.142-.14-.142h-3.064c-.094 0-.14.047-.14.141v.956c0 .094.046.14.14.14h1.666c.056 0 .084.03.084.086 0 .36 0 .62-.036.865-.038.244-.1.447-.147.606-.108.385-.348.664-.638.876-.29.212-.738.35-1.227.35-.545 0-.901-.15-1.21-.353-.306-.203-.517-.454-.67-.915a3.136 3.136 0 0 1-.147-.762 17.366 17.367 0 0 1-.034-.656c-.01-.26-.014-.572-.014-.939a26.401 26.403 0 0 1 .014-.938 15.821 15.822 0 0 1 .035-.656 3.19 3.19 0 0 1 .148-.76 1.89 1.89 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352.508 0 .815.096 1.144.303.33.207.528.492.764.925.047.094.111.118.198.07l1.044-.43c.075-.048.09-.115.042-.199a3.549 3.549 0 0 0-.466-.742 3 3 0 0 0-.679-.607 3.313 3.313 0 0 0-.903-.41A4.068 4.068 0 0 0 19.586 0zM8.217 5.836c-1.69 0-3.036.086-4.297.086-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.773-.029 2.12-.086 3.465-.086 1.29 0 2.951.057 3.667.086v-.831l-1.49-.2c-.773-.115-1.174-.487-1.174-2.264v-4.784c.688.057 1.29.057 2.206.057 1.748 3.123 3.41 5.472 4.355 6.56.86 1.032 2.177 1.691 3.839 1.691.487 0 1.003-.086 1.318-.23v-.744c-1.031 0-2.063-.716-2.808-1.518-1.26-1.376-2.95-3.582-4.355-6.074 2.32-.545 4.04-2.722 4.04-4.9 0-3.208-2.492-4.698-5.758-4.698zm-.515 1.29c2.406 0 3.839 1.26 3.839 3.552 0 2.263-1.547 3.782-4.097 3.782-.974 0-1.404-.03-2.063-.086v-7.19c.66-.059 1.547-.059 2.32-.059z"/></svg></span>
         <span class="sl-label">ResearchGate</span>
       </a>
       <a href="https://orcid.org/0009-0004-7621-1207" target="_blank" rel="noopener" class="sidebar-link">
@@ -140,40 +121,31 @@
   <main class="content">
     <h1 class="page-title">About</h1>
     <p class="page-lede">
-      Computational biologist developing deep learning methods primarily graph neural networks for biomarker identification and protein dynamics analysis.
+      Researcher developing deep learning methods primarily graph neural networks for biomarker identification and protein dynamics analysis.
     </p>
-
     <p>
       I am actively doing my research in the field of <strong> Computational &amp; Systems Biology </strong>, at Department of Bioinformatics, University of North Bengal, where I am pursuing my PhD Coursework. I earned my M.Sc. in Bioinformatics from the same University in 2025, and my B.Sc. in Zoology (Hons.) from Kalimpong College in 2023.
     </p>
-
     <p>
       My research sits at the intersection of <strong>deep learning, machine learning, graph theory, structural bioinformatics and systems biology</strong>. Biological systems have inherent structure — interaction networks, ontological hierarchies, spatial contact graphs, I try to encode that structure directly into learning architectures rather than treating biology as unstructured tabular data.
     </p>
-
     <p>
       I currently focus on two problems: <strong>identifying biomarkers</strong> from gene ontology combining knowledge graphs and natural language processing with graph neural networks, and <strong>predicting protein fluctuations</strong> using physics-constrained neural operators. Both efforts have produced novel algorithms and web tools for researchers, with manuscripts in progress and under review.
     </p>
-
     <p>
       I am also interested in the broader methodological questions this work raises: how do we make hierarchical priors like the Gene Ontology differentiable? How do we handle oversmoothing when message-passing on biological networks? What are the failure modes of physics-informed losses in noisy regimes?
     </p>
-
     <p>
       Additional information can be found in the <a href="publications.html">publications</a>, <a href="software.html">software</a>, and <a href="research.html">research</a> sections. For inquiries or potential collaborations, feel free to <a href="contact.html">get in touch</a>.
     </p>
-
     <div class="highlight-box">
       <p>
         Currently developing <strong>LGNM</strong> and <strong>CABIgoWEB</strong> both web-based tools serving the bioinformatics community.
       </p>
     </div>
-
-    
     <div class="contributions">
       <h2>Selected Contributions</h2>
       <ul class="contrib-list">
-
         <li class="contrib-item">
           <span class="contrib-tag">Web Server</span>
           <div class="contrib-body">
@@ -181,7 +153,6 @@
             <p>Learned Graph Network Model for protein flexibility, normal modes, and conformational dynamics prediction.</p>
           </div>
         </li>
-        
         <li class="contrib-item">
           <span class="contrib-tag">Web Server</span>
           <div class="contrib-body">
@@ -189,12 +160,11 @@
             <p>Biomarker identification using gene-ontology features and deep learning. Combines Graph Neural Networks with Gene Ontology feature on PPI networks input.</p>
           </div>
         </li>
-        
         <li class="contrib-item">
           <span class="contrib-tag">Open Source</span>
           <div class="contrib-body">
             <h3><a href="software.html#scriptadocx">ScriptaDocX</a></h3>
-            <p>Privacy-first document tools running entirely in the browser. </p>
+            <p>Privacy-first document tools running entirely in the browser.</p>
           </div>
         </li>
         <li class="contrib-item">
@@ -206,12 +176,12 @@
         </li>
       </ul>
     </div>
-
   </main>
 </div>
 
 <footer class="footer">
-  <p>© 2026 Bhuwan Sharma </p>
+  <p>© 2026 Bhuwan Sharma</p>
+  <span id="lastUpdated"></span>
 </footer>
 
 <script src="script.js"></script>
